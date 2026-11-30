@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,040 · **Forks**: 1,555 · **Open issues**: 882 · **Contributors**: 26
+- **Stars**: 18,043 · **Forks**: 1,557 · **Open issues**: 885 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 868 · **Open issues**: 14 · **Commits**: 4972
+- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 868 · **Open issues**: 17 · **Commits**: 4972
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 15 | 0 | 6 | 0 | 43 |
-| last60d | 2026-09-30 | 2 | 32 | 0 | 13 | 1 | 123 |
-| 90d | 2026-08-31 | 2 | 33 | 0 | 24 | 2 | 147 |
-| last180d | 2026-06-02 | 4 | 56 | 0 | 46 | 2 | 249 |
-| 360d | 2025-12-04 | 6 | 58 | 0 | 74 | 3 | 385 |
-| last720d | 2024-12-09 | 9 | 58 | 0 | 141 | 4 | 307 |
+| 30d | 2026-10-31 | 1 | 14 | 0 | 6 | 3 | 29 |
+| last60d | 2026-10-01 | 2 | 30 | 0 | 13 | 4 | 108 |
+| 90d | 2026-09-01 | 2 | 33 | 0 | 24 | 5 | 144 |
+| last180d | 2026-06-03 | 4 | 56 | 0 | 46 | 5 | 239 |
+| 360d | 2025-12-05 | 6 | 58 | 0 | 74 | 6 | 377 |
+| last720d | 2024-12-10 | 9 | 58 | 0 | 141 | 7 | 307 |
 
 ## Release assets
 
@@ -86,7 +86,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **165** distros on [repology.org](https://repology.org/project/upx). **13** are ✅ on the latest upstream release, **116** are ⚠️ on an older version.
+Reported by **165** distros on [repology.org](https://repology.org/project/upx). **17** are ✅ on the latest upstream release, **112** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -100,7 +100,7 @@ Reported by **165** distros on [repology.org](https://repology.org/project/upx).
 | Fedora rawhide | `5.3.0` | ⚠️ outdated |
 | Nix unstable | `5.3.0` | ⚠️ outdated |
 | Void | `5.1.1` | ⚠️ outdated |
-| Alpine edge | `5.3.0` | ⚠️ outdated |
+| Alpine edge | `5.3.1` | ✅ latest |
 | openSUSE Tumbleweed | `5.3.0` | ⚠️ outdated |
 
 ## Improve this data
@@ -112,4 +112,4 @@ Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:53:42Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T06:32:16Z._
