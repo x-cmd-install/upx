@@ -48,22 +48,22 @@ x install upx
 
 ## 流行度
 
-- **Star**: 18,043 · **Fork**: 1,557 · **开放 issue**: 885 · **贡献者**: 26
+- **Star**: 18,053 · **Fork**: 1,556 · **开放 issue**: 885 · **贡献者**: 26
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 95 · **开放 PR**: 0 · **已关闭 issue**: 868 · **开放 issue**: 17 · **提交数**: 4972
+- **发布数**: 26 · **已合并 PR**: 95 · **开放 PR**: 0 · **已关闭 issue**: 871 · **开放 issue**: 14 · **提交数**: 4972
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 14 | 0 | 6 | 3 | 29 |
-| last60d | 2026-10-01 | 2 | 30 | 0 | 13 | 4 | 108 |
-| 90d | 2026-09-01 | 2 | 33 | 0 | 24 | 5 | 144 |
-| last180d | 2026-06-03 | 4 | 56 | 0 | 46 | 5 | 239 |
-| 360d | 2025-12-05 | 6 | 58 | 0 | 74 | 6 | 377 |
-| last720d | 2024-12-10 | 9 | 58 | 0 | 141 | 7 | 307 |
+| 30d | 2026-11-02 | 1 | 14 | 0 | 9 | 0 | 29 |
+| last60d | 2026-10-03 | 2 | 30 | 0 | 15 | 1 | 108 |
+| 90d | 2026-09-03 | 2 | 33 | 0 | 26 | 2 | 144 |
+| last180d | 2026-06-05 | 4 | 56 | 0 | 49 | 2 | 239 |
+| 360d | 2025-12-07 | 6 | 58 | 0 | 77 | 3 | 377 |
+| last720d | 2024-12-12 | 9 | 58 | 0 | 143 | 4 | 307 |
 
 ## Release 资产
 
@@ -86,7 +86,7 @@ x install upx
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/upx) 上共有 **165** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**112** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/upx) 上共有 **162** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**106** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -97,11 +97,11 @@ x install upx
 | Ubuntu 24.04 LTS | `4.2.2` | ⚠️ outdated |
 | Arch | `5.2.0` | ⚠️ outdated |
 | Homebrew | `5.3.1` | ✅ latest |
-| Fedora rawhide | `5.3.0` | ⚠️ outdated |
+| Fedora rawhide | `5.3.1` | ✅ latest |
 | Nix unstable | `5.3.0` | ⚠️ outdated |
 | Void | `5.1.1` | ⚠️ outdated |
 | Alpine edge | `5.3.1` | ✅ latest |
-| openSUSE Tumbleweed | `5.3.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `5.3.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -112,4 +112,4 @@ upx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T06:32:16Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T20:22:17Z._
