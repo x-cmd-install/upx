@@ -1,120 +1,5 @@
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: "5.3"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 5.1.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: parrot
-  subrepo: parrot/main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: 4.2.4
-  origversion: 4.2.4-1.1
-  status: outdated
-  maintainers:
-    - robert@debian.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: 4.2.4
-  origversion: 4.2.4-1.1
-  status: outdated
-  maintainers:
-    - robert@debian.org
-  categories:
-    - utils
-- repo: pclinuxos
-  srcname: upx
-  visiblename: upx
-  version: 5.3.1
-  origversion: 5.3.1-1pclos2026
-  status: newest
-  summary: The Ultimate Packer for eXecutables
-  categories:
-    - Archiving/Compression
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: "5.2"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 5.2.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: nix_stable_24_11
-  srcname: upx
-  visiblename: upx
-  version: 4.2.4
-  origversion: null
-  status: outdated
-  summary: Ultimate Packer for eXecutables
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: artix
-  subrepo: world
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 5.2.0
-  origversion: 5.2.0-1
-  status: outdated
-  summary: Extendable, high-performance executable packer for several executable formats
-  licenses:
-    - custom
-    - GPL-2.0-or-later
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: "3.96"
-  origversion: 3.96-2
-  status: outdated
-  maintainers:
-    - robert@debian.org
-  categories:
-    - utils
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: raspbian_testing
+  subrepo: main
   srcname: upx-ucl
   binnames:
     - upx-ucl
@@ -127,37 +12,6 @@
     - bage@debian.org
   categories:
     - utils
-- repo: nix_stable_25_05
-  srcname: upx
-  visiblename: upx
-  version: 5.0.1
-  origversion: null
-  status: outdated
-  summary: Ultimate Packer for eXecutables
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: homebrew
-  srcname: upx
-  visiblename: upx
-  version: 5.3.1
-  origversion: null
-  status: newest
-  summary: Compress/expand executable files
-- repo: mx_23
-  subrepo: main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: 4.2.4
-  origversion: 4.2.4-1.1~mx23+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - utils
 - repo: aerynos
   srcname: upx
   visiblename: upx
@@ -167,19 +21,17 @@
   summary: Packer/compressor for binary executable files
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 4.0.2
-  origversion: 4.0.2-r0
-  status: outdated
-  summary: The Ultimate Packer for eXecutables
-  maintainers:
-    - mitch.tishmack@gmail.com
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 4.2.4
+  origversion: null
+  status: legacy
   licenses:
-    - GPL-2.0 Public-Domain
+    - GPLv2
+  categories:
+    - Development
 - repo: alpine_3_18
   subrepo: community
   srcname: upx
@@ -245,6 +97,17 @@
     - cielesti@protonmail.com
   licenses:
     - GPL-2.0-or-later
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: "5.2"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
 - repo: alpine_3_21
   subrepo: community
   srcname: upx
@@ -360,17 +223,6 @@
   summary: Ultimate Packer for eXecutables
   maintainers:
     - huajingyun@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_11
-  srcname: upx
-  visiblename: upx
-  version: 5.0.2
-  origversion: null
-  status: outdated
-  summary: Ultimate Packer for eXecutables
-  maintainers:
-    - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_edge
@@ -402,6 +254,17 @@
     - GPLv2+
   categories:
     - Archiving/Compression
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 5.2.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
 - repo: altsisyphus
   srcname: upx
   binnames:
@@ -454,18 +317,18 @@
     - chocobo1@aur
   licenses:
     - GPL-2.0-or-later
-- repo: mx_23_testing
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: 4.2.4
-  origversion: 4.2.4-1~mx23+1
+- repo: artix
+  subrepo: world
+  srcname: upx
+  binname: upx
+  visiblename: upx
+  version: 5.2.0
+  origversion: 5.2.0-1
   status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - utils
+  summary: Extendable, high-performance executable packer for several executable formats
+  licenses:
+    - custom
+    - GPL-2.0-or-later
 - repo: chocolatey
   binname: upx
   visiblename: Ultimate Packer for eXecutables
@@ -523,19 +386,6 @@
   categories:
     - Debug
 - repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: "3.96"
-  origversion: 3.96-2+deb11u1
-  status: outdated
-  maintainers:
-    - robert@debian.org
-  categories:
-    - utils
-- repo: debian_11
   subrepo: bullseye/main
   srcname: upx-ucl
   binnames:
@@ -543,6 +393,19 @@
   visiblename: upx-ucl
   version: "3.96"
   origversion: 3.96-2
+  status: outdated
+  maintainers:
+    - robert@debian.org
+  categories:
+    - utils
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: "3.96"
+  origversion: 3.96-2+deb11u1
   status: outdated
   maintainers:
     - robert@debian.org
@@ -628,6 +491,33 @@
     - robert@debian.org
   categories:
     - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: "3.96"
+  origversion: 3.96-2
+  status: outdated
+  maintainers:
+    - robert@debian.org
+  categories:
+    - utils
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: 4.2.4
+  origversion: 4.2.4-2
+  status: outdated
+  maintainers:
+    - upx-ucl@packages.debian.org
+    - bage@debian.org
+  categories:
+    - utils
 - repo: epel_7
   srcname: upx
   visiblename: upx
@@ -681,19 +571,6 @@
     - GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
-- repo: pardus_21
-  subrepo: main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: "3.96"
-  origversion: 3.96-2
-  status: outdated
-  maintainers:
-    - robert@debian.org
-  categories:
-    - utils
 - repo: fedora_40
   subrepo: release
   srcname: upx
@@ -739,20 +616,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: upx
-  binnames:
-    - upx
-  visiblename: upx
-  version: 5.1.1
-  origversion: 5.1.1-1.fc42
-  status: outdated
-  summary: Ultimate Packer for eXecutables
-  licenses:
-    - GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: upx
   binnames:
@@ -761,6 +624,20 @@
   version: 4.2.4
   origversion: 4.2.4-4.fc42
   status: legacy
+  summary: Ultimate Packer for eXecutables
+  licenses:
+    - GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: upx
+  binnames:
+    - upx
+  visiblename: upx
+  version: 5.1.1
+  origversion: 5.1.1-1.fc42
+  status: outdated
   summary: Ultimate Packer for eXecutables
   licenses:
     - GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain
@@ -956,6 +833,13 @@
 - repo: homebrew
   srcname: upx
   visiblename: upx
+  version: 5.3.1
+  origversion: null
+  status: newest
+  summary: Compress/expand executable files
+- repo: homebrew
+  srcname: upx
+  visiblename: upx
   version: HEAD
   origversion: null
   status: rolling
@@ -1019,6 +903,20 @@
     - UPX-exception
   categories:
     - app-arch
+- repo: mageia_cauldron
+  subrepo: core/release
+  srcname: upx
+  binnames:
+    - upx
+  visiblename: upx
+  version: 5.3.1
+  origversion: 5.3.1-1.mga11
+  status: newest
+  summary: The Ultimate Packer for eXecutables
+  licenses:
+    - GPLv2+
+  categories:
+    - Archiving/Compression
 - repo: liguros_stable
   srcname: app-arch/upx-bin
   visiblename: app-arch/upx-bin
@@ -1049,6 +947,259 @@
     - UPX-exception
   categories:
     - app-arch
+- repo: openmamba
+  subrepo: base
+  srcname: upx
+  binnames:
+    - upx
+  visiblename: upx
+  version: 5.3.1
+  origversion: 5.3.1-1mamba
+  status: newest
+  summary: An executable packer for several different executable formats
+  maintainers:
+    - silvan@openmamba.org
+  licenses:
+    - GPL
+  categories:
+    - Applications/Archiving
+- repo: slitaz_i486
+  srcname: upx
+  binname: upx
+  visiblename: upx
+  version: 5.3.0
+  origversion: null
+  status: outdated
+  summary: Ultimate Packer for eXecutables (free version using UCL compression)
+  maintainers:
+    - devl547@gmail.com
+  licenses:
+    - GPL2
+  categories:
+    - system-tools
+- repo: slitaz_x86_64
+  srcname: upx
+  binname: upx
+  visiblename: upx
+  version: 5.3.0
+  origversion: null
+  status: outdated
+  summary: Ultimate Packer for eXecutables (free version using UCL compression)
+  maintainers:
+    - devl547@gmail.com
+  licenses:
+    - GPL2
+  categories:
+    - system-tools
+- repo: solus
+  srcname: upx
+  binname: upx
+  visiblename: upx
+  version: 5.3.0
+  origversion: null
+  status: outdated
+  summary: Ultimate Packer for eXecutables.
+  maintainers:
+    - alfi@getsol.us
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - system.utils
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 5.0.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: alpine_3_18
+  subrepo: community
+  srcname: upx
+  binname: upx
+  visiblename: upx
+  version: 4.0.2
+  origversion: 4.0.2-r0
+  status: outdated
+  summary: The Ultimate Packer for eXecutables
+  maintainers:
+    - mitch.tishmack@gmail.com
+  licenses:
+    - GPL-2.0 Public-Domain
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: upx
+  binname: upx
+  visiblename: upx
+  version: 5.2.0
+  origversion: 5.2.0-1
+  status: outdated
+  summary: Extendable, high-performance executable packer for several executable formats
+  licenses:
+    - custom
+    - GPL-2.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: upx
+  binname: upx
+  visiblename: upx
+  version: 5.2.0
+  origversion: 5.2.0-1
+  status: outdated
+  summary: Extendable, high-performance executable packer for several executable formats
+  licenses:
+    - custom
+    - GPL-2.0-or-later
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: "4.2"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: "4.1"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: "5.3"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: "3.96"
+  origversion: 3.96-3
+  status: outdated
+  maintainers:
+    - robert@debian.org
+  categories:
+    - utils
+- repo: raspbian_stable
+  subrepo: main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: 4.2.4
+  origversion: 4.2.4-1.1
+  status: outdated
+  maintainers:
+    - robert@debian.org
+  categories:
+    - utils
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 5.3.1
+  origversion: null
+  status: newest
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 4.2.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 4.2.2
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 4.2.3
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: "5"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 5.0.2
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: "5.1"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: net.sourceforge.upx.UPX
+  binname: net.sourceforge.upx.UPX
+  visiblename: UPX
+  version: 5.1.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Development
 - repo: liguros_develop
   srcname: app-arch/upx-bin
   visiblename: app-arch/upx-bin
@@ -1140,45 +1291,7 @@
     - GPLv2+
   categories:
     - Archiving/Compression
-- repo: mageia_cauldron
-  subrepo: core/release
-  srcname: upx
-  binnames:
-    - upx
-  visiblename: upx
-  version: 5.3.1
-  origversion: 5.3.1-1.mga11
-  status: newest
-  summary: The Ultimate Packer for eXecutables
-  licenses:
-    - GPLv2+
-  categories:
-    - Archiving/Compression
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 5.2.0
-  origversion: 5.2.0-1
-  status: outdated
-  summary: Extendable, high-performance executable packer for several executable formats
-  licenses:
-    - custom
-    - GPL-2.0-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 5.2.0
-  origversion: 5.2.0-1
-  status: outdated
-  summary: Extendable, high-performance executable packer for several executable formats
-  licenses:
-    - custom
-    - GPL-2.0-or-later
-- repo: manjaro_unstable
   subrepo: extra
   srcname: upx
   binname: upx
@@ -1243,6 +1356,31 @@
     - stevep@mxlinux.org
   categories:
     - utils
+- repo: mx_23
+  subrepo: main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: 4.2.4
+  origversion: 4.2.4-1.1~mx23+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - utils
+- repo: mx_23_testing
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: 4.2.4
+  origversion: 4.2.4-1~mx23+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - utils
 - repo: nix_stable_24_05
   srcname: upx
   visiblename: upx
@@ -1254,10 +1392,54 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-or-later
+- repo: nix_stable_24_11
+  srcname: upx
+  visiblename: upx
+  version: 4.2.4
+  origversion: null
+  status: outdated
+  summary: Ultimate Packer for eXecutables
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: upx
+  visiblename: upx
+  version: 5.0.1
+  origversion: null
+  status: outdated
+  summary: Ultimate Packer for eXecutables
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_11
+  srcname: upx
+  visiblename: upx
+  version: 5.0.2
+  origversion: null
+  status: outdated
+  summary: Ultimate Packer for eXecutables
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_stable_26_05
   srcname: upx
   visiblename: upx
   version: 5.1.1
+  origversion: null
+  status: outdated
+  summary: Ultimate Packer for eXecutables
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: upx
+  visiblename: upx
+  version: 5.3.0
   origversion: null
   status: outdated
   summary: Ultimate Packer for eXecutables
@@ -1298,143 +1480,6 @@
     - GPLv2
   categories:
     - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: "4.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: "4.2"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 4.2.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 4.2.2
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 4.2.3
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 4.2.4
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: "5"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 5.0.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 5.0.2
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: "5.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: net.sourceforge.upx.UPX
-  binname: net.sourceforge.upx.UPX
-  visiblename: UPX
-  version: 5.3.1
-  origversion: null
-  status: newest
-  licenses:
-    - GPLv2
-  categories:
-    - Development
-- repo: openmamba
-  subrepo: base
-  srcname: upx
-  binnames:
-    - upx
-  visiblename: upx
-  version: 5.3.1
-  origversion: 5.3.1-1mamba
-  status: newest
-  summary: An executable packer for several different executable formats
-  maintainers:
-    - silvan@openmamba.org
-  licenses:
-    - GPL
-  categories:
-    - Applications/Archiving
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: upx
@@ -1553,18 +1598,19 @@
     - Apache-2.0 WITH LLVM-exception AND GPL-2.0-or-later AND BSD-4-Clause AND BSD-3-Clause AND MIT AND Zlib AND (CPL-1.0 OR LGPL-2.1-only)
   categories:
     - Development/Tools/Other
-- repo: parabola
-  subrepo: extra
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 5.2.0
-  origversion: 5.2.0-1
+- repo: pardus_21
+  subrepo: main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: "3.96"
+  origversion: 3.96-2
   status: outdated
-  summary: Extendable, high-performance executable packer for several executable formats
-  licenses:
-    - custom
-    - GPL-2.0-or-later
+  maintainers:
+    - robert@debian.org
+  categories:
+    - utils
 - repo: pardus_21
   subrepo: updates/main
   srcname: upx-ucl
@@ -1578,6 +1624,41 @@
     - robert@debian.org
   categories:
     - utils
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: 4.2.4
+  origversion: 4.2.4-1.1
+  status: outdated
+  maintainers:
+    - robert@debian.org
+  categories:
+    - utils
+- repo: parrot
+  subrepo: parrot/main
+  srcname: upx-ucl
+  binnames:
+    - upx-ucl
+  visiblename: upx-ucl
+  version: 4.2.4
+  origversion: 4.2.4-1.1
+  status: outdated
+  maintainers:
+    - robert@debian.org
+  categories:
+    - utils
+- repo: pclinuxos
+  srcname: upx
+  visiblename: upx
+  version: 5.3.1
+  origversion: 5.3.1-1pclos2026
+  status: newest
+  summary: The Ultimate Packer for eXecutables
+  categories:
+    - Archiving/Compression
 - repo: pisi_main
   subrepo: main
   srcname: util/archive/upx
@@ -1660,46 +1741,6 @@
     - robert@debian.org
   categories:
     - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: "3.96"
-  origversion: 3.96-3
-  status: outdated
-  maintainers:
-    - robert@debian.org
-  categories:
-    - utils
-- repo: raspbian_stable
-  subrepo: main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: 4.2.4
-  origversion: 4.2.4-1.1
-  status: outdated
-  maintainers:
-    - robert@debian.org
-  categories:
-    - utils
-- repo: raspbian_testing
-  subrepo: main
-  srcname: upx-ucl
-  binnames:
-    - upx-ucl
-  visiblename: upx-ucl
-  version: 4.2.4
-  origversion: 4.2.4-2
-  status: outdated
-  maintainers:
-    - upx-ucl@packages.debian.org
-    - bage@debian.org
-  categories:
-    - utils
 - repo: ravenports
   srcname: upx
   binname: upx
@@ -1765,48 +1806,6 @@
   status: outdated
   categories:
     - system
-- repo: slitaz_i486
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 5.3.0
-  origversion: null
-  status: outdated
-  summary: Ultimate Packer for eXecutables (free version using UCL compression)
-  maintainers:
-    - devl547@gmail.com
-  licenses:
-    - GPL2
-  categories:
-    - system-tools
-- repo: slitaz_x86_64
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 5.3.0
-  origversion: null
-  status: outdated
-  summary: Ultimate Packer for eXecutables (free version using UCL compression)
-  maintainers:
-    - devl547@gmail.com
-  licenses:
-    - GPL2
-  categories:
-    - system-tools
-- repo: solus
-  srcname: upx
-  binname: upx
-  visiblename: upx
-  version: 5.3.0
-  origversion: null
-  status: outdated
-  summary: Ultimate Packer for eXecutables.
-  maintainers:
-    - alfi@getsol.us
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - system.utils
 - repo: solus
   srcname: upx
   binname: upx-dbginfo
