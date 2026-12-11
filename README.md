@@ -14,12 +14,12 @@ x install upx
 
 ## Code insight
 
-Total: **214,344** lines of code across **594** files in the top 5 languages.
+Total: **214,340** lines of code across **594** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CHeader | 114,063 | 7,171 | 2,597 | 195 |
-| AssemblyGAS | 39,995 | 8,010 | 4,771 | 248 |
+| CHeader | 114,067 | 7,171 | 2,597 | 195 |
+| AssemblyGAS | 39,987 | 8,008 | 4,769 | 248 |
 | Cpp | 39,026 | 5,844 | 4,657 | 65 |
 | C | 13,386 | 2,622 | 1,513 | 60 |
 | Makefile | 2,204 | 516 | 533 | 26 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,067 · **Forks**: 1,555 · **Open issues**: 886 · **Contributors**: 27
+- **Stars**: 18,069 · **Forks**: 1,555 · **Open issues**: 886 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 870 · **Open issues**: 16 · **Commits**: 4983
+- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 870 · **Open issues**: 16 · **Commits**: 4984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 6 | 0 | 6 | 1 | 27 |
-| last60d | 2026-10-11 | 2 | 26 | 0 | 13 | 1 | 87 |
-| 90d | 2026-09-11 | 2 | 33 | 0 | 23 | 3 | 147 |
-| last180d | 2026-06-13 | 3 | 52 | 0 | 49 | 3 | 237 |
-| 360d | 2025-12-15 | 6 | 58 | 0 | 69 | 4 | 382 |
-| last720d | 2024-12-20 | 9 | 58 | 0 | 141 | 5 | 318 |
+| 30d | 2026-11-11 | 1 | 6 | 0 | 6 | 1 | 28 |
+| last60d | 2026-10-12 | 2 | 26 | 0 | 13 | 1 | 88 |
+| 90d | 2026-09-12 | 2 | 33 | 0 | 23 | 3 | 148 |
+| last180d | 2026-06-14 | 3 | 51 | 0 | 49 | 3 | 238 |
+| 360d | 2025-12-16 | 6 | 58 | 0 | 69 | 4 | 383 |
+| last720d | 2024-12-21 | 9 | 58 | 0 | 141 | 5 | 319 |
 
 ## Release assets
 
@@ -84,6 +84,25 @@ Lowest-scoring checks:
 | [upx-5.3.1-win32.zip](https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win32.zip) | 678.3 KiB | `native/win/x64` |
 | [upx-5.3.1-win64.zip](https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip) | 676.7 KiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **164** distros on [repology.org](https://repology.org/project/upx). **32** are ✅ on the latest upstream release, **97** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.2.4` | ⚠️ outdated |
+| Debian 14 | `4.2.4` | ⚠️ outdated |
+| Debian 13 | `4.2.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.2.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `4.2.2` | ⚠️ outdated |
+| Arch | `5.2.0` | ⚠️ outdated |
+| Homebrew | `5.3.1` | ✅ latest |
+| Fedora rawhide | `5.3.1` | ✅ latest |
+| Nix unstable | `5.3.1` | ✅ latest |
+| Void | `5.1.1` | ⚠️ outdated |
+| Alpine edge | `5.3.1` | ✅ latest |
+| openSUSE Tumbleweed | `5.3.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `upx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +112,4 @@ Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:17:55Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:53:57Z._
