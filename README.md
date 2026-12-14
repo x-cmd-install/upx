@@ -14,25 +14,25 @@ x install upx
 
 ## Code insight
 
-Total: **221,963** lines of code across **595** files in the top 5 languages.
+Total: **239,318** lines of code across **605** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CHeader | 121,033 | 7,172 | 2,597 | 195 |
-| AssemblyGAS | 40,085 | 8,034 | 4,779 | 248 |
-| Cpp | 39,115 | 5,863 | 4,662 | 65 |
-| C | 13,455 | 2,635 | 1,520 | 61 |
+| CHeader | 131,371 | 7,172 | 2,602 | 195 |
+| AssemblyGAS | 45,601 | 8,035 | 4,786 | 256 |
+| Cpp | 39,255 | 5,907 | 4,685 | 66 |
+| C | 14,816 | 2,967 | 1,609 | 62 |
 | Makefile | 2,204 | 516 | 533 | 26 |
 
 ## OpenSSF Scorecard
 
-Overall score: **3.5 / 10**
+Overall score: **3 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Security-Policy** (3/10) — security policy file detected
-- **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3.1` (2026-11-26)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 18,067 · **Forks**: 1,554 · **Open issues**: 893 · **Contributors**: 27
+- **Stars**: 18,067 · **Forks**: 1,553 · **Open issues**: 893 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 879 · **Open issues**: 14 · **Commits**: 5014
+- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 879 · **Open issues**: 14 · **Commits**: 5018
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 6 | 0 | 14 | 0 | 47 |
-| last60d | 2026-10-14 | 2 | 24 | 0 | 21 | 0 | 99 |
-| 90d | 2026-09-14 | 2 | 33 | 0 | 31 | 2 | 177 |
-| last180d | 2026-06-16 | 3 | 49 | 0 | 56 | 2 | 250 |
-| 360d | 2025-12-18 | 6 | 58 | 0 | 77 | 3 | 400 |
-| last720d | 2024-12-23 | 9 | 58 | 0 | 149 | 4 | 349 |
+| 30d | 2026-11-14 | 1 | 6 | 0 | 14 | 0 | 51 |
+| last60d | 2026-10-15 | 2 | 24 | 0 | 20 | 0 | 103 |
+| 90d | 2026-09-15 | 2 | 33 | 0 | 31 | 2 | 181 |
+| last180d | 2026-06-17 | 3 | 49 | 0 | 55 | 2 | 254 |
+| 360d | 2025-12-19 | 6 | 58 | 0 | 77 | 3 | 404 |
+| last720d | 2024-12-24 | 9 | 58 | 0 | 149 | 4 | 353 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:55:30Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:43:49Z._
