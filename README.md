@@ -14,15 +14,15 @@ x install upx
 
 ## Code insight
 
-Total: **239,318** lines of code across **605** files in the top 5 languages.
+Total: **239,690** lines of code across **607** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CHeader | 131,371 | 7,172 | 2,602 | 195 |
-| AssemblyGAS | 45,601 | 8,035 | 4,786 | 256 |
-| Cpp | 39,255 | 5,907 | 4,685 | 66 |
+| CHeader | 131,520 | 7,204 | 2,608 | 196 |
+| AssemblyGAS | 45,637 | 8,050 | 4,786 | 256 |
+| Cpp | 39,373 | 5,954 | 4,697 | 67 |
 | C | 14,816 | 2,967 | 1,609 | 62 |
-| Makefile | 2,204 | 516 | 533 | 26 |
+| Makefile | 2,208 | 516 | 533 | 26 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3.1` (2026-11-26)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 18,067 · **Forks**: 1,553 · **Open issues**: 893 · **Contributors**: 27
+- **Stars**: 18,071 · **Forks**: 1,554 · **Open issues**: 893 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 879 · **Open issues**: 14 · **Commits**: 5018
+- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 879 · **Open issues**: 14 · **Commits**: 5025
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 6 | 0 | 14 | 0 | 51 |
-| last60d | 2026-10-15 | 2 | 24 | 0 | 20 | 0 | 103 |
-| 90d | 2026-09-15 | 2 | 33 | 0 | 31 | 2 | 181 |
-| last180d | 2026-06-17 | 3 | 49 | 0 | 55 | 2 | 254 |
-| 360d | 2025-12-19 | 6 | 58 | 0 | 77 | 3 | 404 |
-| last720d | 2024-12-24 | 9 | 58 | 0 | 149 | 4 | 353 |
+| 30d | 2026-11-16 | 1 | 2 | 0 | 14 | 0 | 58 |
+| last60d | 2026-10-17 | 2 | 22 | 0 | 19 | 0 | 110 |
+| 90d | 2026-09-17 | 2 | 33 | 0 | 30 | 2 | 188 |
+| last180d | 2026-06-19 | 3 | 45 | 0 | 55 | 2 | 261 |
+| 360d | 2025-12-21 | 6 | 58 | 0 | 77 | 3 | 411 |
+| last720d | 2024-12-26 | 9 | 58 | 0 | 149 | 4 | 360 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T12:43:49Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:12:22Z._
