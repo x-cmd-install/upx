@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,088 · **Forks**: 1,554 · **Open issues**: 892 · **Contributors**: 27
+- **Stars**: 18,089 · **Forks**: 1,554 · **Open issues**: 893 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 878 · **Open issues**: 14 · **Commits**: 5037
+- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 0 · **Closed issues**: 878 · **Open issues**: 15 · **Commits**: 5037
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 0 | 0 | 13 | 0 | 65 |
-| last60d | 2026-10-24 | 2 | 18 | 0 | 18 | 0 | 113 |
-| 90d | 2026-09-24 | 2 | 33 | 0 | 29 | 1 | 193 |
-| last180d | 2026-06-26 | 3 | 36 | 0 | 51 | 2 | 260 |
-| 360d | 2025-12-28 | 6 | 58 | 0 | 76 | 3 | 422 |
-| last720d | 2025-01-02 | 9 | 58 | 0 | 149 | 4 | 372 |
+| 30d | 2026-11-24 | 1 | 0 | 0 | 13 | 1 | 65 |
+| last60d | 2026-10-25 | 2 | 18 | 0 | 18 | 1 | 113 |
+| 90d | 2026-09-25 | 2 | 33 | 0 | 29 | 2 | 193 |
+| last180d | 2026-06-27 | 3 | 36 | 0 | 51 | 3 | 260 |
+| 360d | 2025-12-29 | 6 | 58 | 0 | 76 | 4 | 422 |
+| last720d | 2025-01-03 | 9 | 58 | 0 | 149 | 5 | 372 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:57:51Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:03:36Z._
