@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 0 | 0 | 13 | 1 | 68 |
-| last60d | 2026-10-26 | 2 | 17 | 0 | 17 | 1 | 116 |
-| 90d | 2026-09-26 | 2 | 33 | 0 | 27 | 2 | 196 |
-| last180d | 2026-06-28 | 3 | 36 | 0 | 51 | 3 | 263 |
-| 360d | 2025-12-30 | 6 | 58 | 0 | 76 | 4 | 425 |
-| last720d | 2025-01-04 | 9 | 58 | 0 | 149 | 5 | 375 |
+| 30d | 2026-11-26 | 1 | 0 | 0 | 12 | 1 | 68 |
+| last60d | 2026-10-27 | 2 | 16 | 0 | 17 | 1 | 116 |
+| 90d | 2026-09-27 | 2 | 33 | 0 | 26 | 2 | 196 |
+| last180d | 2026-06-29 | 3 | 36 | 0 | 51 | 3 | 263 |
+| 360d | 2025-12-31 | 6 | 58 | 0 | 76 | 4 | 425 |
+| last720d | 2025-01-05 | 9 | 58 | 0 | 149 | 5 | 375 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T04:51:13Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T04:48:21Z._
