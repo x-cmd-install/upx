@@ -48,22 +48,22 @@ x install upx
 
 ## 流行度
 
-- **Star**: 18,106 · **Fork**: 1,557 · **开放 issue**: 896 · **贡献者**: 27
+- **Star**: 18,108 · **Fork**: 1,558 · **开放 issue**: 898 · **贡献者**: 27
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 95 · **开放 PR**: 2 · **已关闭 issue**: 879 · **开放 issue**: 17 · **提交数**: 5042
+- **发布数**: 26 · **已合并 PR**: 95 · **开放 PR**: 2 · **已关闭 issue**: 880 · **开放 issue**: 18 · **提交数**: 5042
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 9 | 3 | 67 |
-| last60d | 2026-10-31 | 1 | 14 | 2 | 18 | 3 | 106 |
-| 90d | 2026-10-01 | 2 | 30 | 2 | 25 | 4 | 183 |
-| last180d | 2026-07-03 | 3 | 35 | 2 | 52 | 5 | 257 |
-| 360d | 2026-01-04 | 6 | 58 | 2 | 77 | 6 | 407 |
-| last720d | 2025-01-09 | 9 | 58 | 2 | 149 | 7 | 377 |
+| 30d | 2026-12-01 | 0 | 0 | 2 | 10 | 4 | 67 |
+| last60d | 2026-11-01 | 1 | 14 | 2 | 19 | 4 | 106 |
+| 90d | 2026-10-02 | 2 | 30 | 2 | 25 | 5 | 183 |
+| last180d | 2026-07-04 | 3 | 35 | 2 | 53 | 6 | 257 |
+| 360d | 2026-01-05 | 6 | 58 | 2 | 78 | 7 | 407 |
+| last720d | 2025-01-10 | 9 | 58 | 2 | 149 | 8 | 377 |
 
 ## Release 资产
 
@@ -84,25 +84,6 @@ x install upx
 | [upx-5.3.1-win32.zip](https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win32.zip) | 678.3 KiB | `native/win/x64` |
 | [upx-5.3.1-win64.zip](https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip) | 676.7 KiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/upx) 上共有 **162** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**93** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `4.2.4` | ⚠️ outdated |
-| Debian 14 | `4.2.4` | ⚠️ outdated |
-| Debian 13 | `4.2.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.2.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.2.2` | ⚠️ outdated |
-| Arch | `5.2.0` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `5.3.1` | ✅ latest |
-| Nix unstable | `5.3.1` | ✅ latest |
-| Void | `5.1.1` | ⚠️ outdated |
-| Alpine edge | `5.3.1` | ✅ latest |
-| openSUSE Tumbleweed | `5.3.1` | ✅ latest |
-
 ## 改进这些数据
 
 upx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `upx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -112,4 +93,4 @@ upx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T05:10:23Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T05:13:52Z._
