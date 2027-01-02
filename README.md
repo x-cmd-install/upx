@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,108 · **Forks**: 1,559 · **Open issues**: 898 · **Contributors**: 27
+- **Stars**: 18,107 · **Forks**: 1,560 · **Open issues**: 898 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 3 · **Closed issues**: 880 · **Open issues**: 18 · **Commits**: 5042
+- **Releases**: 26 · **Merged PRs**: 95 · **Open PRs**: 1 · **Closed issues**: 882 · **Open issues**: 16 · **Commits**: 5042
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 3 | 10 | 4 | 67 |
-| last60d | 2026-11-02 | 1 | 14 | 3 | 19 | 4 | 106 |
-| 90d | 2026-10-03 | 2 | 30 | 3 | 25 | 5 | 183 |
-| last180d | 2026-07-05 | 3 | 34 | 3 | 53 | 6 | 257 |
-| 360d | 2026-01-06 | 6 | 58 | 3 | 78 | 7 | 407 |
-| last720d | 2025-01-11 | 9 | 58 | 3 | 149 | 8 | 377 |
+| 30d | 2026-12-03 | 0 | 0 | 1 | 12 | 2 | 67 |
+| last60d | 2026-11-03 | 1 | 10 | 1 | 21 | 2 | 106 |
+| 90d | 2026-10-04 | 2 | 30 | 1 | 27 | 3 | 183 |
+| last180d | 2026-07-06 | 3 | 34 | 1 | 53 | 4 | 257 |
+| 360d | 2026-01-07 | 6 | 58 | 1 | 80 | 5 | 407 |
+| last720d | 2025-01-12 | 9 | 58 | 1 | 151 | 6 | 377 |
 
 ## Release assets
 
@@ -84,25 +84,6 @@ Lowest-scoring checks:
 | [upx-5.3.1-win32.zip](https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win32.zip) | 678.3 KiB | `native/win/x64` |
 | [upx-5.3.1-win64.zip](https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip) | 676.7 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **162** distros on [repology.org](https://repology.org/project/upx). **33** are ✅ on the latest upstream release, **93** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.2.4` | ⚠️ outdated |
-| Debian 14 | `4.2.4` | ⚠️ outdated |
-| Debian 13 | `4.2.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.2.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.2.2` | ⚠️ outdated |
-| Arch | `5.2.0` | ⚠️ outdated |
-| Homebrew | `5.3.1` | ✅ latest |
-| Fedora rawhide | `5.3.1` | ✅ latest |
-| Nix unstable | `5.3.1` | ✅ latest |
-| Void | `5.1.1` | ⚠️ outdated |
-| Alpine edge | `5.3.1` | ✅ latest |
-| openSUSE Tumbleweed | `5.3.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `upx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -112,4 +93,4 @@ Install metadata for upx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:38:03Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:00:45Z._
